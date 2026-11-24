@@ -235,45 +235,6 @@
             "nota_curador": null
         },
         {
-            "id": 54,
-            "grupo": "intermediaria",
-            "genero": "M",
-            "idioma": "pt-BR",
-            "rotulo": "Onyx",
-            "amostra": "amostras/54.mp3",
-            "cifroes": "$$",
-            "familia": "OpenAI",
-            "em_teste": false,
-            "provedor": "openai",
-            "nota_curador": null
-        },
-        {
-            "id": 55,
-            "grupo": "intermediaria",
-            "genero": "F",
-            "idioma": "pt-BR",
-            "rotulo": "Sage",
-            "amostra": "amostras/55.mp3",
-            "cifroes": "$$",
-            "familia": "OpenAI",
-            "em_teste": false,
-            "provedor": "openai",
-            "nota_curador": null
-        },
-        {
-            "id": 56,
-            "grupo": "intermediaria",
-            "genero": "F",
-            "idioma": "pt-BR",
-            "rotulo": "Coral",
-            "amostra": "amostras/56.mp3",
-            "cifroes": "$$",
-            "familia": "OpenAI",
-            "em_teste": false,
-            "provedor": "openai",
-            "nota_curador": null
-        },
-        {
             "id": 1,
             "grupo": "chirp",
             "genero": "F",
@@ -784,6 +745,6 @@
     ],
     "versao": 1,
     "exemplo": false,
-    "gerado_em": "2026-11-19T18:40:13-03:00",
+    "gerado_em": "2026-11-24T06:20:00-03:00",
     "texto_amostra": "Olá, colega! Nesse artigo sobre psoríase em placas, o risanquizumabe levou 82% dos pacientes ao PASI 90 na semana 16, e o primary endpoint foi alcançado. Não houve hepatotoxicidade, e o LDL ficou estável em 98 mg/dL, segundo o New England Journal of Medicine."
 }
