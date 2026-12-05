@@ -27,6 +27,19 @@
             "nota_curador": null
         },
         {
+            "id": 61,
+            "grupo": "economica",
+            "genero": "F",
+            "idioma": "pt-BR",
+            "rotulo": "Standard-A",
+            "amostra": "amostras/61.mp3",
+            "cifroes": "$",
+            "familia": "Standard",
+            "em_teste": false,
+            "provedor": "google",
+            "nota_curador": null
+        },
+        {
             "id": 37,
             "grupo": "economica",
             "genero": "M",
@@ -612,6 +625,19 @@
             "nota_curador": null
         },
         {
+            "id": 60,
+            "grupo": "chirp",
+            "genero": "M",
+            "idioma": "pt-BR",
+            "rotulo": "Zubenelgenubi",
+            "amostra": "amostras/60.mp3",
+            "cifroes": "$$$",
+            "familia": "Chirp 3",
+            "em_teste": false,
+            "provedor": "google",
+            "nota_curador": null
+        },
+        {
             "id": 59,
             "grupo": "gemini_pro",
             "genero": "F",
@@ -745,6 +771,6 @@
     ],
     "versao": 1,
     "exemplo": false,
-    "gerado_em": "2026-12-04T00:08:13-03:00",
+    "gerado_em": "2026-12-05T15:08:13-03:00",
     "texto_amostra": "Olá, colega! Nesse artigo sobre psoríase em placas, o risanquizumabe levou 82% dos pacientes ao PASI 90 na semana 16, e o primary endpoint foi alcançado. Não houve hepatotoxicidade, e o LDL ficou estável em 98 mg/dL, segundo o New England Journal of Medicine."
 }
